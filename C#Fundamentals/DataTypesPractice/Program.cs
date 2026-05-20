@@ -4,12 +4,22 @@ class Program
 {
     static void Main()
     {
-        int result = Add(10, 20);
-        Console.WriteLine("Sum: " + result);
-    }
+        try
+        {
+            int num1 = 10;
+            int num2 = 0;
 
-    static int Add(int a, int b)
-    {
-        return a + b;
+            int result = num1 / num2;
+
+            Console.WriteLine(result);
+        }
+        catch (DivideByZeroException ex)
+        {
+            Console.WriteLine("Error: Cannot divide by zero!");
+        }
+        finally
+        {
+            Console.WriteLine("Program ended.");
+        }
     }
 }
