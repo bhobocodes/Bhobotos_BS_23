@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OOPPractise")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9a5c00acd3d194af869909c614fa1f4faff36290")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+687715951da6eaa2d3ca7d3e13fcc055fc734663")]
 [assembly: System.Reflection.AssemblyProductAttribute("OOPPractise")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OOPPractise")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
